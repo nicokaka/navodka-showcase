@@ -1,3 +1,8 @@
+<a name="en"></a>
+<div align="right">
+  <strong>🇺🇸 English</strong> · <a href="#pt-br">🇧🇷 Português</a>
+</div>
+
 <div align="center">
 
 # Navodka
@@ -97,8 +102,12 @@ navodka report acme-portal --theme portfolio --alias Evaluated-Target
 
 ---
 
-<details>
-<summary><strong>Versão em Português (PT-BR)</strong></summary>
+<a name="pt-br"></a>
+<div align="right">
+  <a href="#en">🇺🇸 English</a> · <strong>🇧🇷 Português</strong>
+</div>
+
+## 🇧🇷 Português (PT-BR)
 
 ### Visão Geral
 
@@ -113,5 +122,3 @@ O **Navodka** centraliza essas frentes em um motor Python CLI-first embarcado co
 - **SCA Lockfile-First + Inteligência de Ameaças:** consultas em lote no `OSV.dev` cruzadas com **EPSS** e **CISA KEV** (com cache offline de 24h) para gerar um **Priority Score (0–100)** transparente e auditável.
 - **Ingestor SARIF 2.1.0 & Reteste Escopado:** consolida saídas de `Gitleaks`, `Trivy`, `Semgrep` e `OWASP ZAP` com deduplicação `PurePosixPath` portátil e diff de reteste restrito ao mesmo coletor e escopo.
 - **Evidências Sanitizadas & Relatórios Blindados:** remoção de metadados `EXIF`/`tEXt`/`XMP` + checagem `SHA-256` em capturas, síntese editorial determinística sem LLM e exportação HTML/PDF com `autoescape=True` e CSP estrita.
-
-</details>
